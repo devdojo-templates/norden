@@ -1,0 +1,62 @@
+# The visual editor's contract for sections/menu-grid.html.
+# The grid shows every entry in the drinks collection whose Category
+# matches the Category field below — add a second block with a different
+# category for a second course.
+title: Menu course
+description: Photograph-led cards for one category of the drinks collection
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "Coffee"
+    body:
+        type: textarea
+        label: Supporting copy
+        description: Leave empty to hide it.
+        rows: 2
+        default: "Pulled on a two-group lever machine, ground to order, and served in ceramic unless you ask otherwise."
+    category:
+        type: text
+        label: Category to show
+        description: Must match the Category on the collection entries — Coffee or Kitchen.
+        default: "Coffee"
+    drinks:
+        type: repeater
+        label: Menu items
+        add_button_label: "Add item"
+        item_label: name
+        source: drinks
+        sub_fields:
+            name:
+                type: text
+                label: Name
+                default: "New item"
+            slug:
+                type: text
+                label: URL slug
+                default: "new-item"
+            link:
+                type: url
+                label: Page link
+                default: "/menu"
+            category:
+                type: text
+                label: Category
+                default: "Coffee"
+            price:
+                type: text
+                label: Price
+                default: "$4.00"
+            tagline:
+                type: textarea
+                label: Card description
+                rows: 2
+                default: ""
+            image:
+                type: image
+                label: Photograph
+                default: ""
+            imageAlt:
+                type: text
+                label: Photograph description
+                default: ""

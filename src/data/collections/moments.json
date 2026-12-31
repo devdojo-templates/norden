@@ -1,0 +1,8 @@
+[
+    { "image": "/images/hero-latte.jpg", "imageAlt": "A cappuccino with rosetta latte art beside a vase of eucalyptus" },
+    { "image": "/images/interior.jpg", "imageAlt": "The counter and menu board on a bright morning" },
+    { "image": "/images/moment-guest.jpg", "imageAlt": "A guest holding a ceramic cup by the window" },
+    { "image": "/images/moment-pastries.jpg", "imageAlt": "A tray of cookies cooling on parchment" },
+    { "image": "/images/moment-vase.jpg", "imageAlt": "A bud vase and folded napkin on an oak table" },
+    { "image": "/images/pour-over.jpg", "imageAlt": "A pour-over dripper brewing over a glass carafe" }
+]

@@ -1,0 +1,6 @@
+# Column types for values.json — the four reasons on the home page.
+# `icon` names one of the drawn icons in components/icon.html.
+fields:
+    icon: { type: text }
+    term: { type: text }
+    detail: { type: textarea }

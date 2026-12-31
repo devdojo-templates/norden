@@ -1,0 +1,4 @@
+# Column types for moments.json — the photo strip on the home page.
+fields:
+    image: { type: image }
+    imageAlt: { type: text }

@@ -1,0 +1,92 @@
+<Props
+    eyebrow="Specialty coffee. Made with care."
+    heading="Good coffee."
+    headingSecondLine="Great moments."
+    body="We source the finest beans and roast them with precision to bring out their character. Thoughtfully crafted, beautifully served."
+    primaryText="Explore our menu"
+    primaryHref="/menu"
+    secondaryText="Watch our story"
+    secondaryHref="/about"
+    image="/images/hero-latte.jpg"
+    imageAlt="A cappuccino with rosetta latte art beside a vase of eucalyptus"
+    sealText="QUALITY COFFEE · MADE SIMPLE · "
+    quote="The best flat white in the city."
+    quoteName="Emma L."
+    quoteAvatar="https://assets.ui.sh/avatars/15.webp?size=160"
+    :quoteRating="5"
+    featuredEyebrow="Featured drink"
+    featuredName="Iced Oat Latte"
+    featuredBody="Silky, smooth and balanced."
+    featuredImage="/images/drink-iced-oat-latte.jpg"
+    featuredHref="/menu/iced-oat-latte"
+/>
+{{-- The masthead. A 47/53 split that runs edge to edge: paper and type on the left, the photograph bleeding off the right with the seal turning over it. The left column's padding tracks the page container so the headline lines up with the wordmark above it. --}}
+<section class="grid items-stretch lg:grid-cols-[47fr_53fr]">
+
+    <div class="flex items-center bg-shell px-6 py-16 sm:px-8 sm:py-20 lg:py-24 lg:pr-14 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))]">
+        <div class="w-full max-w-xl">
+
+            <p class="eyebrow flex items-center gap-3 text-muted">
+                <svg viewBox="0 0 32 8" class="h-2 w-8 shrink-0 fill-none stroke-current" stroke-width="1" aria-hidden="true"><path d="M0 6h20l6-4"/><path d="M22 2h4v4"/></svg>
+                {eyebrow}
+            </p>
+
+            <h1 class="display-hero mt-6 max-w-[16ch] font-display text-balance text-ink" data-reveal>
+                {heading}
+                <If headingSecondLine>
+                <br>{headingSecondLine}
+                </If>
+            </h1>
+
+            <p class="mt-7 max-w-[46ch] text-base/7 text-pretty text-muted" data-reveal>{body}</p>
+
+            <div class="mt-9 flex flex-wrap items-center gap-3" data-reveal>
+                <a href="{primaryHref}" class="inline-flex items-center gap-2 rounded-full bg-accent py-3.5 pr-3 pl-6 text-base font-medium text-accent-ink hover:bg-accent-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm">
+                    {primaryText}
+                    <svg viewBox="0 0 16 16" class="size-4 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+                </a>
+                <a href="{secondaryHref}" class="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface py-3.5 pr-6 pl-3 text-base font-medium text-ink hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm">
+                    <svg viewBox="0 0 24 24" class="size-6 shrink-0 fill-current" aria-hidden="true"><path d="M12 2.75a9.25 9.25 0 1 0 0 18.5 9.25 9.25 0 0 0 0-18.5zm0 1.5a7.75 7.75 0 1 1 0 15.5 7.75 7.75 0 0 1 0-15.5zM10.4 8.6l5 3.4-5 3.4z"/></svg>
+                    {secondaryText}
+                </a>
+            </div>
+
+            <div class="mt-12 grid gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,16rem)] sm:items-stretch" data-reveal>
+
+                <div class="flex items-start gap-4 border-t border-line pt-6 sm:border-t-0 sm:border-r sm:pt-0 sm:pr-6">
+                    <img src="{quoteAvatar}" alt="" width="48" height="48" loading="lazy" decoding="async" class="size-12 shrink-0 rounded-full object-cover outline-1 -outline-offset-1 outline-black/5">
+                    <div class="min-w-0">
+                        <p class="relative font-display text-base/6 text-pretty text-ink italic before:absolute before:inline before:-translate-x-full before:content-['\201C'] after:inline after:content-['\201D']">{quote}</p>
+                        <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <Stars :rating="quoteRating" />
+                            <span class="text-sm text-muted">— {quoteName}</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="{featuredHref}" class="group relative flex items-center gap-4 rounded-2xl border border-line bg-surface p-3 hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                    <span class="img-zoom block size-16 shrink-0 overflow-hidden rounded-xl">
+                        <img src="{featuredImage}" alt="" width="128" height="128" loading="lazy" decoding="async" class="size-full object-cover">
+                    </span>
+                    <span class="min-w-0 flex-1 pb-6">
+                        <span class="eyebrow block whitespace-nowrap text-muted">{featuredEyebrow}</span>
+                        <span class="mt-1.5 block font-display text-lg leading-tight text-ink group-hover:text-accent">{featuredName}</span>
+                        <span class="mt-1 block text-sm text-muted">{featuredBody}</span>
+                    </span>
+                    <span class="absolute right-3 bottom-3 flex size-8 items-center justify-center rounded-full border border-line text-muted group-hover:border-accent group-hover:bg-accent group-hover:text-accent-ink">
+                        <svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+                    </span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="relative min-h-80 lg:min-h-[38rem]">
+        <img src="{image}" alt="{imageAlt}" width="1000" height="1333" class="absolute inset-0 size-full object-cover object-bottom">
+        <div class="absolute top-6 right-6 sm:top-10 sm:right-10">
+            <Seal :text="sealText" size="size-28 sm:size-36" />
+        </div>
+    </div>
+
+</section>

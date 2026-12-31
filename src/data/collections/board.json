@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Ceremonial matcha",
+        "note": "Stone-ground, whisked to order",
+        "price": "$5.25",
+        "group": "Tea"
+    },
+    {
+        "name": "Masala chai",
+        "note": "Steeped with whole spices, not syrup",
+        "price": "$4.75",
+        "group": "Tea"
+    },
+    {
+        "name": "Hojicha latte",
+        "note": "Roasted green tea, low caffeine",
+        "price": "$5.00",
+        "group": "Tea"
+    },
+    {
+        "name": "Fresh mint tea",
+        "note": "A handful of leaves and hot water",
+        "price": "$3.50",
+        "group": "Tea"
+    },
+    {
+        "name": "Sourdough toast",
+        "note": "Cultured butter and sea salt",
+        "price": "$4.50",
+        "group": "Kitchen"
+    },
+    {
+        "name": "Retail beans",
+        "note": "Whatever is on the pour-over bar, 250g",
+        "price": "$18.00",
+        "group": "Kitchen"
+    }
+]

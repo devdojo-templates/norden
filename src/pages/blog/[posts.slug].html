@@ -1,0 +1,22 @@
+{{-- Dynamic journal page: one URL per entry of src/data/collections/posts.json, matched on `slug`. Inside this file posts is the MATCHED entry while entries stays the whole collection. --}}
+<LayoutsMain :title="posts.title" :description="posts.description" current="/blog">
+
+    <SectionsArticle
+        :title="posts.title"
+        :description="posts.description"
+        :category="posts.category"
+        :dateFormatted="posts.dateFormatted"
+        :readTime="posts.readTime"
+        :author="posts.author"
+        :image="posts.image"
+        :imageAlt="posts.imageAlt"
+        :body="posts.content" />
+
+    <SectionsJournal
+        eyebrow="More from the journal"
+        linkText="All entries"
+        limit="4"
+        :exclude="posts.slug"
+        :posts="entries" />
+
+</LayoutsMain>

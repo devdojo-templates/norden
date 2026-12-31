@@ -1,0 +1,65 @@
+# The visual editor's contract for sections/favorites.html.
+# Cards come from the drinks collection: any entry with Featured switched
+# on appears here, in collection order.
+title: Signature favourites
+description: The featured items off the board, as photograph-led cards
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Signature favourites"
+    linkText:
+        type: text
+        label: Link text
+        description: Leave empty to hide the link.
+        default: "View full menu"
+    linkHref:
+        type: url
+        label: Link
+        default: "/menu"
+    drinks:
+        type: repeater
+        label: Menu items
+        add_button_label: "Add item"
+        item_label: name
+        source: drinks
+        sub_fields:
+            name:
+                type: text
+                label: Name
+                default: "New item"
+            slug:
+                type: text
+                label: URL slug
+                description: The address of its page — /menu/{slug}.
+                default: "new-item"
+            link:
+                type: url
+                label: Page link
+                default: "/menu"
+            category:
+                type: text
+                label: Category
+                description: Coffee or Kitchen — this is what the menu page groups by.
+                default: "Coffee"
+            price:
+                type: text
+                label: Price
+                default: "$4.00"
+            featured:
+                type: toggle
+                label: Show on the home page
+                default: "0"
+            tagline:
+                type: textarea
+                label: Card description
+                rows: 2
+                default: ""
+            image:
+                type: image
+                label: Photograph
+                default: ""
+            imageAlt:
+                type: text
+                label: Photograph description
+                default: ""

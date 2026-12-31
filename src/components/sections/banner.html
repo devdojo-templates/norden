@@ -1,0 +1,52 @@
+<Props
+    eyebrow="Seasonal special"
+    heading="Maple Vanilla Latte"
+    headingSecondLine=""
+    body="Smooth espresso with real maple and vanilla, finished with a light maple drizzle. On the board until the end of November."
+    ctaText="Try the seasonal menu"
+    ctaHref="/menu"
+    image="/images/seasonal-maple.jpg"
+    imageAlt="A maple latte topped with whipped cream beside autumn leaves"
+    showLeaf="1"
+/>
+{{-- The wide band. One photograph married to one offer, used for the seasonal drink on the home page and for the sourcing note at the foot of a drink page. The drawn sprig in the corner is the same mark as the logo, enlarged and faded. --}}
+<section class="bg-canvas pb-16 sm:pb-20 lg:pb-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+        <div class="relative grid overflow-hidden rounded-2xl bg-shell sm:grid-cols-2 lg:grid-cols-[42fr_58fr]" data-reveal>
+
+            <div class="img-zoom min-h-56 overflow-hidden">
+                <img src="{image}" alt="{imageAlt}" width="1400" height="788" loading="lazy" decoding="async" class="size-full object-cover">
+            </div>
+
+            <div class="relative flex flex-col justify-center p-8 sm:p-10 lg:p-14">
+                <If condition="showLeaf == '1'">
+                <Mark size="pointer-events-none absolute -right-6 -bottom-8 size-48 text-accent/8" />
+                </If>
+
+                <p class="eyebrow relative flex items-center gap-3 text-muted">
+                    <svg viewBox="0 0 32 8" class="h-2 w-8 shrink-0 fill-none stroke-current" stroke-width="1" aria-hidden="true"><path d="M0 6h20l6-4"/><path d="M22 2h4v4"/></svg>
+                    {eyebrow}
+                </p>
+
+                <h2 class="display-sub relative mt-5 max-w-[22ch] font-display text-balance text-ink">
+                    {heading}
+                    <If headingSecondLine>
+                    <br>{headingSecondLine}
+                    </If>
+                </h2>
+
+                <p class="relative mt-5 max-w-[52ch] text-base/7 text-pretty text-muted">{body}</p>
+
+                <If ctaText>
+                <div class="relative mt-8">
+                    <a href="{ctaHref}" class="inline-flex items-center gap-2 rounded-full bg-accent py-3 pr-3 pl-6 text-base font-medium text-accent-ink hover:bg-accent-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm">
+                        {ctaText}
+                        <svg viewBox="0 0 16 16" class="size-4 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+                    </a>
+                </div>
+                </If>
+            </div>
+
+        </div>
+    </div>
+</section>

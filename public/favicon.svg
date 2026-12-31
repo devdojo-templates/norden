@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <style>
+        path, ellipse { fill: #5a6b4f }
+        @media (prefers-color-scheme: dark) { path, ellipse { fill: #b9c7ab } }
+    </style>
+    <path d="M11.45 21.5V7.5h1.1v14z"/>
+    <ellipse cx="8.5" cy="15.6" rx="3.4" ry="1.5" transform="rotate(-30 8.5 15.6)"/>
+    <ellipse cx="15.5" cy="15.6" rx="3.4" ry="1.5" transform="rotate(30 15.5 15.6)"/>
+    <ellipse cx="8.9" cy="11.7" rx="3.1" ry="1.4" transform="rotate(-32 8.9 11.7)"/>
+    <ellipse cx="15.1" cy="11.7" rx="3.1" ry="1.4" transform="rotate(32 15.1 11.7)"/>
+    <ellipse cx="9.4" cy="8.2" rx="2.7" ry="1.25" transform="rotate(-34 9.4 8.2)"/>
+    <ellipse cx="14.6" cy="8.2" rx="2.7" ry="1.25" transform="rotate(34 14.6 8.2)"/>
+    <ellipse cx="12" cy="5" rx="1.35" ry="2.5"/>
+</svg>

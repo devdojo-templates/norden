@@ -1,0 +1,43 @@
+{{-- Dynamic drink page: one URL per entry of src/data/collections/drinks.json, matched on `slug`. Inside this file drinks is the MATCHED entry while entries stays the whole collection. Add an entry there and its page appears. --}}
+<LayoutsMain :title="drinks.name" :description="drinks.tagline" current="/menu">
+
+    <SectionsDrinkHero
+        :eyebrow="drinks.eyebrow"
+        :name="drinks.name"
+        :description="drinks.description"
+        :price="drinks.price"
+        :image="drinks.image"
+        :imageAlt="drinks.imageAlt"
+        :trait1="drinks.trait1"
+        :trait1Icon="drinks.trait1Icon"
+        :trait2="drinks.trait2"
+        :trait2Icon="drinks.trait2Icon"
+        :trait3="drinks.trait3"
+        :trait3Icon="drinks.trait3Icon" />
+
+    <SectionsDrinkDetail
+        :body="drinks.content"
+        :ingredient1="drinks.ingredient1"
+        :ingredient2="drinks.ingredient2"
+        :ingredient3="drinks.ingredient3"
+        :ingredient4="drinks.ingredient4"
+        :servingSize="drinks.servingSize"
+        :calories="drinks.calories"
+        :totalFat="drinks.totalFat"
+        :carbohydrates="drinks.carbohydrates"
+        :sugar="drinks.sugar"
+        :protein="drinks.protein" />
+
+    <SectionsRelatedDrinks :current="drinks.slug" :drinks="entries" />
+
+    <SectionsBanner
+        eyebrow="Caring for more than coffee"
+        heading="Sustainably sourced."
+        headingSecondLine="Thoughtfully served."
+        body="From compostable packaging to direct trade partnerships, we are committed to doing our part for the planet and the people behind every cup."
+        ctaText="Read our story"
+        ctaHref="/about"
+        image="/images/coffee-cherries.jpg"
+        imageAlt="Ripe red coffee cherries on a branch" />
+
+</LayoutsMain>

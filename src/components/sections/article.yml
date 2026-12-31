@@ -1,0 +1,53 @@
+# The visual editor's contract for sections/article.html.
+# On /blog/{slug} every field is filled from the matching entry of the
+# posts collection — edit the entry in the Content editor rather than here.
+title: Journal entry
+description: "One entry: the title block, the wide photograph, and the body"
+fields:
+    title:
+        type: text
+        label: Title
+        default: ""
+    description:
+        type: textarea
+        label: Standfirst
+        rows: 3
+        default: ""
+    category:
+        type: text
+        label: Category
+        default: ""
+    dateFormatted:
+        type: text
+        label: Date
+        default: ""
+    readTime:
+        type: text
+        label: Reading time
+        default: ""
+    author:
+        type: text
+        label: Author
+        default: ""
+    image:
+        type: image
+        label: Photograph
+        default: ""
+    imageAlt:
+        type: text
+        label: Photograph description
+        default: ""
+    body:
+        type: textarea
+        label: Body
+        description: Accepts HTML. On a journal page this comes from the collection entry.
+        rows: 12
+        default: ""
+    backText:
+        type: text
+        label: Back link text
+        default: "All journal entries"
+    backHref:
+        type: url
+        label: Back link
+        default: "/blog"

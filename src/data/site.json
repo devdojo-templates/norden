@@ -1,0 +1,27 @@
+{
+    "name": "Norden",
+    "nav_links": [
+        { "text": "Home", "url": "/" },
+        { "text": "Menu", "url": "/menu" },
+        { "text": "About", "url": "/about" },
+        { "text": "Blog", "url": "/blog" },
+        { "text": "Visit Us", "url": "/visit" }
+    ],
+    "footer_navigation": [
+        { "text": "Home", "url": "/" },
+        { "text": "Menu", "url": "/menu" },
+        { "text": "About", "url": "/about" },
+        { "text": "Blog", "url": "/blog" },
+        { "text": "Visit Us", "url": "/visit" }
+    ],
+    "footer_information": [
+        { "text": "Gift cards", "url": "/visit" },
+        { "text": "Careers", "url": "/about" },
+        { "text": "Private events", "url": "/visit" },
+        { "text": "Wholesale beans", "url": "/menu" }
+    ],
+    "hours": [
+        { "days": "Mon – Fri", "time": "7:00 AM – 7:00 PM" },
+        { "days": "Sat – Sun", "time": "8:00 AM – 6:00 PM" }
+    ]
+}

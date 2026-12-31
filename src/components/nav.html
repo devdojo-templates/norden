@@ -1,0 +1,62 @@
+<Props
+    :links="[]"
+    current="/"
+    sublabel="Coffee House"
+    ctaText="Book a Table"
+    ctaHref="/visit"
+/>
+{{-- The bar. Links live in src/data/site.json (nav_links); the underline follows whichever one matches the page's current path. Below lg the links move into a disclosure that works with JavaScript switched off. --}}
+<header class="sticky top-0 z-50 border-b border-line bg-surface/95 backdrop-blur-sm">
+    <nav class="mx-auto flex w-full max-w-7xl items-center gap-6 px-6 py-4 sm:px-8" aria-label="Main">
+
+        <div class="flex flex-1 items-center">
+            <a href="/" aria-label="Homepage" class="group flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                <Mark size="size-8 text-accent" />
+                <span class="flex flex-col">
+                    <span class="font-display text-xl leading-none tracking-[0.2em] text-ink uppercase">{site.name}</span>
+                    <span class="mt-1 text-[0.5625rem] leading-none tracking-[0.28em] text-muted uppercase">{sublabel}</span>
+                </span>
+            </a>
+        </div>
+
+        <ul role="list" class="flex items-center gap-8 max-lg:hidden">
+            <Foreach links="link">
+            <li class="text-sm">
+                <If condition="link.url == current">
+                <a href="{link.url}" aria-current="page" class="border-b-2 border-accent pb-1 text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">{link.text}</a>
+                </If>
+                <If condition="link.url != current">
+                <a href="{link.url}" class="border-b-2 border-transparent pb-1 text-muted hover:border-line hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">{link.text}</a>
+                </If>
+            </li>
+            </Foreach>
+        </ul>
+
+        <div class="flex flex-1 items-center justify-end gap-2">
+            <a href="{ctaHref}" class="inline-flex items-center gap-2 rounded-full bg-accent py-2.5 pr-2.5 pl-5 text-sm font-medium text-accent-ink hover:bg-accent-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent max-sm:hidden">
+                {ctaText}
+                <svg viewBox="0 0 16 16" class="size-4 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+            </a>
+
+            <details class="relative lg:hidden">
+                <summary class="flex size-11 cursor-pointer list-none items-center justify-center rounded-full text-ink marker:hidden hover:bg-shell focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+                    <span class="sr-only">Open the menu</span>
+                    <svg viewBox="0 0 24 24" class="size-6 shrink-0 fill-current" aria-hidden="true"><path d="M3 6.25h18v1.5H3zM3 11.25h18v1.5H3zM3 16.25h18v1.5H3z"/></svg>
+                </summary>
+                <div class="absolute right-0 z-50 mt-4 w-64 rounded-2xl border border-line bg-surface p-3 shadow-xl shadow-ink/5">
+                    <ul role="list" class="flex flex-col">
+                        <Foreach links="link">
+                        <li class="text-base">
+                            <a href="{link.url}" class="flex rounded-xl px-4 py-3 text-ink hover:bg-shell focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{link.text}</a>
+                        </li>
+                        </Foreach>
+                        <li class="mt-2 border-t border-line pt-3 text-base">
+                            <a href="{ctaHref}" class="flex justify-center rounded-full bg-accent px-4 py-3 font-medium text-accent-ink hover:bg-accent-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{ctaText}</a>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+
+    </nav>
+</header>

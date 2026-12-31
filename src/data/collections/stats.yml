@@ -1,0 +1,5 @@
+# Column types for stats.json — the three figures under the story text.
+fields:
+    icon: { type: text }
+    value: { type: text }
+    label: { type: text }

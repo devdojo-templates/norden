@@ -1,0 +1,24 @@
+<Props
+    name="Flat White"
+    tagline=""
+    price=""
+    image=""
+    imageAlt=""
+    link="/menu"
+/>
+{{-- One item off the board. The whole card is a single anchor, so the photograph, the name and the price are all one target; the arrow is decoration, not a second link. Shared by the home page's signature row and the menu grid. --}}
+<a href="{link}" class="group flex flex-col rounded-2xl border border-line bg-surface p-3 hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" data-reveal>
+    <span class="img-zoom block aspect-4/3 overflow-hidden rounded-xl bg-shell">
+        <img src="{image}" alt="{imageAlt}" width="800" height="600" loading="lazy" decoding="async" class="size-full object-cover">
+    </span>
+    <span class="flex flex-1 flex-col px-2 pt-5 pb-2">
+        <span class="font-display text-lg leading-tight text-ink group-hover:text-accent">{name}</span>
+        <span class="mt-2 block text-base/6 text-pretty text-muted sm:text-sm/6">{tagline}</span>
+        <span class="mt-auto flex items-center justify-between gap-3 pt-6">
+            <span class="text-base font-medium text-ink tabular-nums">{price}</span>
+            <span class="flex size-8 shrink-0 items-center justify-center rounded-full border border-line text-muted group-hover:border-accent group-hover:bg-accent group-hover:text-accent-ink">
+                <svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+            </span>
+        </span>
+    </span>
+</a>

@@ -1,0 +1,47 @@
+# The visual editor's contract for sections/menu-board.html.
+# Rows come from the board collection and are split into the two columns
+# by their Group value.
+title: Written board
+description: A plain typographic list for everything without a photograph
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "Also on the board"
+    body:
+        type: textarea
+        label: Supporting copy
+        rows: 2
+        default: "Everything else we make. No photograph, no page — just a name, a note and a price, the way it is written on the wall."
+    groupOne:
+        type: text
+        label: Left column group
+        default: "Tea"
+    groupTwo:
+        type: text
+        label: Right column group
+        default: "Kitchen"
+    items:
+        type: repeater
+        label: Board rows
+        add_button_label: "Add row"
+        item_label: name
+        source: board
+        sub_fields:
+            name:
+                type: text
+                label: Name
+                default: "New row"
+            note:
+                type: text
+                label: Note
+                default: ""
+            price:
+                type: text
+                label: Price
+                default: "$4.00"
+            group:
+                type: text
+                label: Group
+                description: Must match one of the two column headings.
+                default: "Tea"

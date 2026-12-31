@@ -1,0 +1,43 @@
+<Props label="Greenleaf & 4th, Portland" />
+{{-- The drawn map. A neighbourhood block plan in the template's own palette rather than a tile from a map provider: it loads instantly, never expires, never needs an API key, and it restyles with the tokens. The pin marks the shop. --}}
+<svg viewBox="0 0 480 320" class="h-full w-full" role="img" aria-label="Map of the neighbourhood around {label}">
+    <rect width="480" height="320" class="fill-canvas"/>
+
+    <!-- Blocks -->
+    <g class="fill-shell">
+        <rect x="18" y="16" width="150" height="104" rx="4"/>
+        <rect x="196" y="16" width="118" height="104" rx="4"/>
+        <rect x="342" y="16" width="120" height="60" rx="4"/>
+        <rect x="342" y="104" width="120" height="72" rx="4"/>
+        <rect x="18" y="148" width="150" height="72" rx="4"/>
+        <rect x="196" y="148" width="118" height="72" rx="4"/>
+        <rect x="18" y="248" width="150" height="56" rx="4"/>
+        <rect x="196" y="248" width="266" height="56" rx="4"/>
+    </g>
+
+    <!-- The park on the corner -->
+    <rect x="342" y="204" width="120" height="72" rx="4" class="fill-accent/15"/>
+    <g class="fill-accent/40">
+        <circle cx="372" cy="232" r="9"/>
+        <circle cx="402" cy="248" r="12"/>
+        <circle cx="434" cy="228" r="8"/>
+    </g>
+
+    <!-- The centre line of each road -->
+    <g class="stroke-line" stroke-width="1" fill="none">
+        <path d="M0 134h480M0 234h480M182 0v320M328 0v320"/>
+    </g>
+
+    <!-- Street names, set along the road they belong to -->
+    <g class="fill-muted text-[9px] [letter-spacing:0.14em]">
+        <text x="24" y="131" class="uppercase">Greenleaf St</text>
+        <text x="336" y="196" class="uppercase" transform="rotate(-90 336 196)">4th Ave</text>
+    </g>
+
+    <!-- The shop, on the block just off the crossing -->
+    <g transform="translate(128 152)">
+        <circle cx="12" cy="12" r="19" class="fill-accent/15"/>
+        <path d="M12 0a9.5 9.5 0 0 0-9.5 9.5c0 6.6 8.1 13.7 8.45 14a1.6 1.6 0 0 0 2.1 0c.35-.3 8.45-7.4 8.45-14A9.5 9.5 0 0 0 12 0z" class="fill-accent"/>
+        <circle cx="12" cy="9.2" r="3.4" class="fill-canvas"/>
+    </g>
+</svg>

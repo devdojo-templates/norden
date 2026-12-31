@@ -1,0 +1,30 @@
+# The visual editor's contract for sections/values.html.
+# Rows come from the values collection; `icon` names one of the drawn icons.
+title: Why guests love it
+description: Four reasons on recessed wells, each with a drawn icon
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Why guests love Norden"
+    values:
+        type: repeater
+        label: Reasons
+        add_button_label: "Add reason"
+        item_label: term
+        source: values
+        sub_fields:
+            icon:
+                type: text
+                label: Icon name
+                description: One of leaf, croissant, chair, calendar, cup, bean, sun, drop, spark, clock, pin, phone, mail.
+                default: "leaf"
+            term:
+                type: text
+                label: Title
+                default: "New reason"
+            detail:
+                type: textarea
+                label: Description
+                rows: 3
+                default: ""

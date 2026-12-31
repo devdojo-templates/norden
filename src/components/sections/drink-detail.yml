@@ -1,0 +1,78 @@
+# The visual editor's contract for sections/drink-detail.html.
+# On /menu/{slug} the body, ingredients and nutrition are filled from the
+# matching entry of the drinks collection.
+title: Drink specification
+description: Prose on the left, ingredients and nutrition on the right
+fields:
+    aboutHeading:
+        type: text
+        label: Left heading
+        default: "About this drink"
+    body:
+        type: textarea
+        label: Body
+        description: Accepts HTML. On a drink page this comes from the collection entry.
+        rows: 8
+        default: ""
+    noteHeading:
+        type: text
+        label: Note heading
+        description: Leave empty to hide the note.
+        default: "Made with care"
+    noteBody:
+        type: textarea
+        label: Note copy
+        rows: 3
+        default: "We use premium beans, plant-based milks and time-honoured technique to make every drink to order, one at a time."
+    ingredientsHeading:
+        type: text
+        label: Ingredients heading
+        default: "Ingredients"
+    ingredient1:
+        type: text
+        label: First ingredient
+        default: ""
+    ingredient2:
+        type: text
+        label: Second ingredient
+        default: ""
+    ingredient3:
+        type: text
+        label: Third ingredient
+        default: ""
+    ingredient4:
+        type: text
+        label: Fourth ingredient
+        default: ""
+    nutritionHeading:
+        type: text
+        label: Nutrition heading
+        default: "Nutrition information"
+    servingSize:
+        type: text
+        label: Serving size
+        default: ""
+    calories:
+        type: text
+        label: Calories
+        default: ""
+    totalFat:
+        type: text
+        label: Total fat
+        default: ""
+    carbohydrates:
+        type: text
+        label: Carbohydrates
+        default: ""
+    sugar:
+        type: text
+        label: Sugar
+        default: ""
+    protein:
+        type: text
+        label: Protein
+        default: ""
+    disclaimer:
+        type: text
+        label: Disclaimer
+        default: "Nutrition information is estimated and may vary."

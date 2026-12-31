@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Sophie M.",
+        "quote": "Norden is my daily ritual. The coffee is always perfect, and the space feels like a warm hug.",
+        "avatar": "https://assets.ui.sh/avatars/3.webp?size=160",
+        "rating": 5
+    },
+    {
+        "name": "Daniel K.",
+        "quote": "The iced oat latte is unmatched, and the team makes you feel right at home every single morning.",
+        "avatar": "https://assets.ui.sh/avatars/12.webp?size=160",
+        "rating": 5
+    },
+    {
+        "name": "Grace T.",
+        "quote": "Beautiful café, amazing pastries and excellent coffee. I have started bringing everyone I know.",
+        "avatar": "https://assets.ui.sh/avatars/7.webp?size=160",
+        "rating": 5
+    }
+]

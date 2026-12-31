@@ -1,0 +1,57 @@
+<Props
+    heading="Also on the board"
+    body="Everything else we make. No photograph, no page — just a name, a note and a price, the way it is written on the wall."
+    groupOne="Tea"
+    groupTwo="Kitchen"
+    :items="[]"
+/>
+{{-- The written board. A plain typographic list for everything that does not carry its own photograph, split into two columns by the group column in the board collection. The rules between rows are the only decoration it gets. --}}
+<section class="bg-shell py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <div class="border-b border-line pb-6">
+            <h2 class="display-sub font-display text-ink">{heading}</h2>
+            <If body>
+            <p class="mt-3 max-w-[62ch] text-base/7 text-pretty text-muted">{body}</p>
+            </If>
+        </div>
+
+        <div class="mt-10 grid gap-x-16 gap-y-12 lg:grid-cols-2">
+
+            <div data-reveal>
+                <h3 class="eyebrow text-accent">{groupOne}</h3>
+                <dl class="mt-5">
+                    <Foreach items="item">
+                        <If condition="item.group == groupOne">
+                        <div class="flex items-baseline justify-between gap-6 border-t border-line py-4">
+                            <div class="min-w-0">
+                                <dt class="font-display text-lg text-ink">{item.name}</dt>
+                                <dd class="mt-1 text-base/6 text-pretty text-muted sm:text-sm/6">{item.note}</dd>
+                            </div>
+                            <span class="shrink-0 text-base font-medium text-ink tabular-nums">{item.price}</span>
+                        </div>
+                        </If>
+                    </Foreach>
+                </dl>
+            </div>
+
+            <div data-reveal>
+                <h3 class="eyebrow text-accent">{groupTwo}</h3>
+                <dl class="mt-5">
+                    <Foreach items="item">
+                        <If condition="item.group == groupTwo">
+                        <div class="flex items-baseline justify-between gap-6 border-t border-line py-4">
+                            <div class="min-w-0">
+                                <dt class="font-display text-lg text-ink">{item.name}</dt>
+                                <dd class="mt-1 text-base/6 text-pretty text-muted sm:text-sm/6">{item.note}</dd>
+                            </div>
+                            <span class="shrink-0 text-base font-medium text-ink tabular-nums">{item.price}</span>
+                        </div>
+                        </If>
+                    </Foreach>
+                </dl>
+            </div>
+
+        </div>
+    </div>
+</section>

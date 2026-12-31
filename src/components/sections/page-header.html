@@ -1,0 +1,22 @@
+<Props
+    eyebrow="The menu"
+    heading="Everything on the board today."
+    body=""
+/>
+{{-- The opening block on an inner page. Deliberately quieter than the home page masthead: paper, a rule, and the title. --}}
+<section class="border-b border-line bg-shell">
+    <div class="mx-auto w-full max-w-7xl px-6 py-14 sm:px-8 sm:py-16 lg:py-20">
+
+        <p class="eyebrow flex items-center gap-3 text-muted">
+            <svg viewBox="0 0 32 8" class="h-2 w-8 shrink-0 fill-none stroke-current" stroke-width="1" aria-hidden="true"><path d="M0 6h20l6-4"/><path d="M22 2h4v4"/></svg>
+            {eyebrow}
+        </p>
+
+        <h1 class="display-section mt-5 max-w-[24ch] font-display text-balance text-ink">{heading}</h1>
+
+        <If body>
+        <p class="mt-6 max-w-[62ch] text-base/7 text-pretty text-muted">{body}</p>
+        </If>
+
+    </div>
+</section>

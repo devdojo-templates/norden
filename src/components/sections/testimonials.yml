@@ -1,0 +1,36 @@
+# The visual editor's contract for sections/testimonials.html.
+title: Guest quotes
+description: Three quotes with photographs and ratings, from the testimonials collection
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "What our guests say"
+    testimonials:
+        type: repeater
+        label: Quotes
+        add_button_label: "Add quote"
+        item_label: name
+        source: testimonials
+        sub_fields:
+            name:
+                type: text
+                label: Name
+                default: "New guest"
+            quote:
+                type: textarea
+                label: Quote
+                rows: 3
+                default: ""
+            avatar:
+                type: image
+                label: Photograph
+                default: "https://assets.ui.sh/avatars/1.webp?size=160"
+            rating:
+                type: number
+                label: Rating
+                description: Out of five.
+                min: 1
+                max: 5
+                step: 1
+                default: "5"

@@ -1,0 +1,15 @@
+# Column types for posts.json. One entry becomes one page at /blog/{slug}
+# via pages/blog/[posts.slug].html — the body lives in `content` and
+# opens in the rich editor.
+fields:
+    title: { type: text }
+    slug: { type: text }
+    link: { type: url }
+    description: { type: textarea }
+    dateFormatted: { type: text }
+    readTime: { type: text }
+    category: { type: text }
+    author: { type: text }
+    image: { type: image }
+    imageAlt: { type: text }
+    content: { type: richtext }

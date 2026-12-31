@@ -1,0 +1,67 @@
+[
+    {
+        "title": "Five tips for a better pour over",
+        "slug": "better-pour-over",
+        "link": "/blog/better-pour-over",
+        "description": "Simple techniques to bring out clarity and flavour in every cup, using the kit you already own.",
+        "dateFormatted": "May 10, 2026",
+        "readTime": "6 min read",
+        "category": "Brewing",
+        "author": "Mara Lind",
+        "image": "/images/pour-over.jpg",
+        "imageAlt": "A glass pour-over dripper brewing coffee into a carafe",
+        "content": "<p>Most people who tell us their home coffee is disappointing are doing one of five things, and none of them require buying anything. Here is the short version of the conversation we have across the counter most mornings.</p><h2>1. Weigh the coffee</h2><p>Not a scoop, not a heaped spoon — a scale. Sixty grams of coffee per litre of water is the ratio we use on the bar, which works out to about 18g for a large mug. A scoop can be out by a third either way, and a third is the difference between sweet and sour.</p><h2>2. Let the kettle sit</h2><p>Water straight off a rolling boil scalds the grounds and pulls bitterness. Take the kettle off, count to thirty, then pour. You are aiming for around 94°C and that half-minute gets you there without a thermometer.</p><h2>3. Bloom, and mean it</h2><p>Pour just enough water to wet the bed — roughly twice the weight of the coffee — and wait forty seconds. You will see it swell and hiss as it releases carbon dioxide. Skipping this is the single most common mistake, and it makes everything after it uneven.</p><h2>4. Pour in circles, slowly</h2><p>Keep the water moving in a steady spiral from the centre outwards, and never pour down the sides of the filter. The whole brew should take three to four minutes. If it is running through in ninety seconds your grind is too coarse; if it stalls past five, too fine.</p><h2>5. Taste it before you change anything</h2><p>Sour and thin means under-extracted: grind finer. Bitter and drying means over-extracted: grind coarser. Change one variable at a time and write it down. Three mornings of that and you will have dialled in your grinder for good.</p>"
+    },
+    {
+        "title": "The story behind our beans",
+        "slug": "story-behind-our-beans",
+        "link": "/blog/story-behind-our-beans",
+        "description": "From farm to cup — how we source responsibly, and why we visit the people who grow what we roast.",
+        "dateFormatted": "April 28, 2026",
+        "readTime": "8 min read",
+        "category": "Sourcing",
+        "author": "Jonas Weir",
+        "image": "/images/coffee-cherries.jpg",
+        "imageAlt": "Ripe red coffee cherries on a branch",
+        "content": "<p>Every bag on our shelf can be traced back to a farm, a harvest year and a price. That sounds like the sort of thing a coffee shop says on a chalkboard, so here is what it actually means in practice.</p><h2>We buy from four farms</h2><p>Not four importers — four farms. Two in Huila, Colombia, one in Guji, Ethiopia, and one cooperative of eleven smallholders in Nariño. Keeping the list short is deliberate: it means we can pay attention, and it means a bad year for one of them is a conversation rather than a spreadsheet decision.</p><h2>What we pay</h2><p>We publish the price we pay per kilo for green coffee on the bag, alongside the commodity price for the same month. In every lot we have bought since opening, ours has been between two and four times higher. That is not generosity, it is what specialty coffee costs when someone is not absorbing the difference for you.</p><blockquote>If the price on the bag looks high, the alternative is that somebody upstream is being paid too little.</blockquote><h2>We go</h2><p>Once a year, one of us gets on a plane during harvest. It is expensive and it is the least skippable thing we do. You cannot judge a drying patio from an email, and you cannot ask a producer what they actually need without sitting down with them.</p><h2>What changed because of it</h2><p>Two things, this year. We moved our Colombian contract from a single annual purchase to two smaller ones, which suits the farm's cash flow far better than one lump sum in March. And we started buying a lower-grade lot from the same farm for our cold brew, which turns coffee that would otherwise go to the commodity market into a product we can stand behind.</p>"
+    },
+    {
+        "title": "Café culture: slow down, connect",
+        "slug": "slow-down-connect",
+        "link": "/blog/slow-down-connect",
+        "description": "Why taking a moment for coffee can change your day, and what we design the room around.",
+        "dateFormatted": "April 15, 2026",
+        "readTime": "5 min read",
+        "category": "The room",
+        "author": "Mara Lind",
+        "image": "/images/moment-guest.jpg",
+        "imageAlt": "A guest holding a ceramic cup by a sunlit window",
+        "content": "<p>There is a table by the window at the front of the shop that we have been asked to remove twice — once by a consultant, once by a friend who runs a much busier café than ours. It seats two, it is the best light in the room, and it is occupied for most of the day by people who order one drink and stay for an hour.</p><p>We kept it, and we will keep it, because it is the whole point.</p><h2>The economics of staying</h2><p>A café that optimises purely for throughput ends up with hard chairs, loud music and no power sockets. It works. It also produces a room nobody wants to be in, and it quietly trains your regulars to order at the door and leave.</p><p>Our version of the maths is longer. Someone who sits for an hour on Tuesday is someone who brings three colleagues on Thursday. We would rather have forty people who feel like the room belongs to them than four hundred who feel processed by it.</p><h2>What we actually design for</h2><p>Chairs you can sit in for ninety minutes. Enough hard surfaces to keep the room lively and enough soft ones to stop it echoing. Sockets on two walls. And a counter low enough that you can see the person making your drink and say something to them if you want to.</p><h2>The part we cannot design</h2><p>The rest of it is not ours. It is the two regulars who discovered they went to the same school. It is the writer in the corner on Thursdays. All we can really do is put the table by the window and leave it there.</p>"
+    },
+    {
+        "title": "Why we stopped charging for oat milk",
+        "slug": "oat-milk",
+        "link": "/blog/oat-milk",
+        "description": "A small change to the price list that says more about how we think than most of the menu does.",
+        "dateFormatted": "March 30, 2026",
+        "readTime": "4 min read",
+        "category": "The room",
+        "author": "Jonas Weir",
+        "image": "/images/drink-iced-oat-latte.jpg",
+        "imageAlt": "An iced oat latte in a tall glass",
+        "content": "<p>We used to charge sixty cents for oat milk. We stopped in January, and it is the change guests have thanked us for most.</p><h2>The old reasoning</h2><p>Barista oat costs us roughly twice what dairy does per litre. Charging the difference felt like straightforward cost recovery, and every café we knew did the same thing.</p><h2>Why it was wrong</h2><p>Because of who was paying it. The surcharge landed almost entirely on people who cannot drink dairy, and on people who have made a decision about it that we happen to agree with. We were running a small tax on both groups and calling it fairness.</p><p>The number was also not large enough to matter to us and just large enough to be annoying at the counter — the classic sign of a bad policy.</p><h2>What we did instead</h2><p>We raised every milk drink by fifteen cents and removed the surcharge entirely. Roughly a third of our milk drinks are made with oat, so the arithmetic works out close to neutral. Nobody has mentioned the fifteen cents. Several people mention the oat every week.</p>"
+    },
+    {
+        "title": "Meet the Tuesday bakers",
+        "slug": "tuesday-bakers",
+        "link": "/blog/tuesday-bakers",
+        "description": "The two people who arrive at four in the morning so the counter is full by seven.",
+        "dateFormatted": "March 12, 2026",
+        "readTime": "6 min read",
+        "category": "The room",
+        "author": "Mara Lind",
+        "image": "/images/moment-pastries.jpg",
+        "imageAlt": "A tray of freshly baked cookies and pastries cooling on parchment",
+        "content": "<p>Most of what you buy here before nine in the morning was made by two people you will probably never meet, because they have gone home by the time the room fills up.</p><h2>Priya, four to eleven</h2><p>Priya runs the lamination. She came to us from a bread bakery and spent her first month quietly rebuilding our croissant schedule from a two-day process to a three-day one, which is why the layers changed last spring. If you have noticed the croissants got better, that was her and she will deny it.</p><h2>Tomas, five to noon</h2><p>Tomas handles everything sweet and everything that goes in the oven twice. The cardamom buns are his recipe, adapted from his grandmother's and, by his own account, still not as good.</p><h2>What their morning looks like</h2><p>The ovens go on at 4:15. The first croissant tray is in by six and out by half past, and the second goes in at nine so there is something warm at mid-morning. Between those, everything else: the frangipane, the cookie dough that was portioned yesterday, the buns that proved overnight.</p><p>By the time the first guest walks in at seven, the day's baking is essentially finished. It is the least visible shift in the building and it is the one the whole counter rests on.</p>"
+    }
+]

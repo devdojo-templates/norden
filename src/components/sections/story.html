@@ -1,0 +1,52 @@
+<Props
+    eyebrow="Our story"
+    heading="A calm corner for crafted coffee."
+    body="Norden is a neighbourhood coffee house built on the belief that quality and care make better mornings."
+    bodyTwo="We buy from four farms, roast in small batches, and make every drink to order. Whether you are here for the morning ritual or an afternoon reset, the table by the window is yours for as long as you want it."
+    image="/images/interior.jpg"
+    imageAlt="The counter and menu board on a bright morning"
+    imageSide="left"
+    :stats="[]"
+/>
+{{-- The story. An editorial two-column: photograph on one side, a short piece of prose on the other, and the three figures worth knowing set on hairline dividers underneath. Switch the photograph to the other side to break the rhythm on a second page. --}}
+<section class="bg-surface py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 sm:px-8 lg:grid-cols-2 lg:gap-16">
+
+        <If imageSide="left">
+        <div class="img-zoom overflow-hidden rounded-2xl bg-shell" data-reveal>
+            <img src="{image}" alt="{imageAlt}" width="1200" height="900" loading="lazy" decoding="async" class="aspect-4/3 w-full object-cover">
+        </div>
+        </If>
+
+        <div>
+            <p class="eyebrow flex items-center gap-3 text-muted">
+                <svg viewBox="0 0 32 8" class="h-2 w-8 shrink-0 fill-none stroke-current" stroke-width="1" aria-hidden="true"><path d="M0 6h20l6-4"/><path d="M22 2h4v4"/></svg>
+                {eyebrow}
+            </p>
+
+            <h2 class="display-section mt-5 max-w-[24ch] font-display text-balance text-ink" data-reveal>{heading}</h2>
+
+            <p class="mt-6 max-w-[62ch] text-base/7 text-pretty text-muted" data-reveal>{body}</p>
+            <If bodyTwo>
+            <p class="mt-4 max-w-[62ch] text-base/7 text-pretty text-muted" data-reveal>{bodyTwo}</p>
+            </If>
+
+            <dl class="stagger mt-10 grid grid-cols-3 border-t border-line pt-8">
+                <Foreach stats="stat">
+                <div class="flex flex-col items-center gap-2 border-line text-center not-first:border-l not-first:pl-4 not-last:pr-4" data-reveal>
+                    <Icon :name="stat.icon" size="size-6 text-accent" />
+                    <dd class="font-display text-2xl text-ink tabular-nums">{stat.value}</dd>
+                    <dt class="text-sm text-muted">{stat.label}</dt>
+                </div>
+                </Foreach>
+            </dl>
+        </div>
+
+        <If condition="imageSide != 'left'">
+        <div class="img-zoom overflow-hidden rounded-2xl bg-shell" data-reveal>
+            <img src="{image}" alt="{imageAlt}" width="1200" height="900" loading="lazy" decoding="async" class="aspect-4/3 w-full object-cover">
+        </div>
+        </If>
+
+    </div>
+</section>

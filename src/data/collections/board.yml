@@ -1,0 +1,7 @@
+# Column types for board.json — the typographic list on the menu page for
+# everything that does not carry its own photograph and page.
+fields:
+    name: { type: text }
+    note: { type: text }
+    price: { type: text }
+    group: { type: text }

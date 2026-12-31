@@ -1,0 +1,43 @@
+# The visual editor's contract for sections/banner.html.
+title: Wide banner
+description: One photograph married to one offer — the seasonal drink, or a note at the foot of a page
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Seasonal special"
+    heading:
+        type: text
+        label: Heading, first line
+        default: "Maple Vanilla Latte"
+    headingSecondLine:
+        type: text
+        label: Heading, second line
+        description: Leave empty for a single-line heading.
+        default: ""
+    body:
+        type: textarea
+        label: Supporting copy
+        rows: 3
+        default: "Smooth espresso with real maple and vanilla, finished with a light maple drizzle. On the board until the end of November."
+    ctaText:
+        type: text
+        label: Button text
+        description: Leave empty to hide the button.
+        default: "Try the seasonal menu"
+    ctaHref:
+        type: url
+        label: Button link
+        default: "/menu"
+    image:
+        type: image
+        label: Photograph
+        default: "/images/seasonal-maple.jpg"
+    imageAlt:
+        type: text
+        label: Photograph description
+        default: "A maple latte topped with whipped cream beside autumn leaves"
+    showLeaf:
+        type: toggle
+        label: Show the sprig watermark
+        default: "1"

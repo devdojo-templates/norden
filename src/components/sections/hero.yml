@@ -1,0 +1,93 @@
+# The visual editor's contract for sections/hero.html.
+title: Hero
+description: The split masthead — headline and actions on paper, photograph bleeding off the right
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        description: The small tracked line above the headline.
+        default: "Specialty coffee. Made with care."
+    heading:
+        type: text
+        label: Headline, first line
+        default: "Good coffee."
+    headingSecondLine:
+        type: text
+        label: Headline, second line
+        description: Leave empty for a single-line headline.
+        default: "Great moments."
+    body:
+        type: textarea
+        label: Supporting copy
+        rows: 3
+        default: "We source the finest beans and roast them with precision to bring out their character. Thoughtfully crafted, beautifully served."
+    primaryText:
+        type: text
+        label: Primary button
+        default: "Explore our menu"
+    primaryHref:
+        type: url
+        label: Primary button link
+        default: "/menu"
+    secondaryText:
+        type: text
+        label: Secondary button
+        default: "Watch our story"
+    secondaryHref:
+        type: url
+        label: Secondary button link
+        default: "/about"
+    image:
+        type: image
+        label: Hero photograph
+        default: "/images/hero-latte.jpg"
+    imageAlt:
+        type: text
+        label: Photograph description
+        description: Read aloud by screen readers.
+        default: "A cappuccino with rosetta latte art beside a vase of eucalyptus"
+    sealText:
+        type: text
+        label: Seal text
+        description: Runs around the turning roundel. Keep the trailing separator so it loops cleanly.
+        default: "QUALITY COFFEE · MADE SIMPLE · "
+    quote:
+        type: text
+        label: Quote
+        default: "The best flat white in the city."
+    quoteName:
+        type: text
+        label: Quote attribution
+        default: "Emma L."
+    quoteAvatar:
+        type: image
+        label: Quote photo
+        default: "https://assets.ui.sh/avatars/15.webp?size=160"
+    quoteRating:
+        type: number
+        label: Quote rating
+        description: Out of five.
+        min: 1
+        max: 5
+        step: 1
+        default: "5"
+    featuredEyebrow:
+        type: text
+        label: Featured card label
+        default: "Featured drink"
+    featuredName:
+        type: text
+        label: Featured card title
+        default: "Iced Oat Latte"
+    featuredBody:
+        type: text
+        label: Featured card copy
+        default: "Silky, smooth and balanced."
+    featuredImage:
+        type: image
+        label: Featured card photo
+        default: "/images/drink-iced-oat-latte.jpg"
+    featuredHref:
+        type: url
+        label: Featured card link
+        default: "/menu/iced-oat-latte"

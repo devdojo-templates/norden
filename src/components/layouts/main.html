@@ -1,0 +1,48 @@
+<Props title="Home" description="" current="/" />
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{title} · {site.name}</title>
+    <meta name="description" content="{description}">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+    <!-- Source Serif 4 sets every heading; Inter carries the body and the labels. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+    <!-- Loads Tailwind, then the tokens, the type scale, the prose rules and the motion system -->
+    <Vite src="src/css/site.css" />
+
+    <!-- Flags JavaScript before first paint so scroll reveals never flash -->
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="/js/main.js" defer></script>
+</head>
+<body class="min-h-dvh bg-canvas font-sans text-ink antialiased" data-instant-navigation>
+<!--
+    THESIS: a neighbourhood coffee house as a printed object, not a
+    restaurant landing page. Refuses the centred hero and the wall of equal
+    cards.
+    OWN-WORLD: warm paper ground, one sage accent, hairline rules, a serif
+    display against a quiet grotesque, photography that runs to the edge.
+    STORY: the visitor sees the room, reads what is on today, and leaves
+    knowing where it is and when it opens.
+    FIRST VIEWPORT: 47/53 split, headline and two actions on paper at the
+    left, a full-bleed cup photograph at the right carrying a turning seal.
+    FORM: split editorial masthead.
+-->
+
+    <Nav :links="site.nav_links" :current="current" />
+
+    <main class="isolate">
+        <Slot />
+    </main>
+
+    <Footer :navigation="site.footer_navigation" :information="site.footer_information" :hours="site.hours" />
+
+</body>
+</html>

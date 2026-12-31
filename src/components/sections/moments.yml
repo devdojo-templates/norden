@@ -1,0 +1,28 @@
+# The visual editor's contract for sections/moments.html.
+title: Moments
+description: A six-frame photo strip from the moments collection
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Moments at Norden"
+    body:
+        type: textarea
+        label: Supporting copy
+        rows: 2
+        default: "Snapshots from our space and the people who make it what it is."
+    moments:
+        type: repeater
+        label: Photographs
+        add_button_label: "Add photograph"
+        item_label: imageAlt
+        source: moments
+        sub_fields:
+            image:
+                type: image
+                label: Photograph
+                default: ""
+            imageAlt:
+                type: text
+                label: Description
+                default: ""

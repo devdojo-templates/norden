@@ -1,0 +1,31 @@
+<LayoutsMain title="Visit us" description="Norden is at 123 Greenleaf Street, Portland. Open from seven on weekdays and eight at the weekend — no booking needed, but you can if you want one." current="/visit">
+
+    <SectionsPageHeader
+        eyebrow="Visit us"
+        heading="Greenleaf Street, first door past the crossing."
+        body="There is no booking system for a single table — just come in. If you want the long table at the back for six or more, or the whole room for an evening, tell us a week ahead." />
+
+    <SectionsVisit
+        eyebrow="Finding us"
+        cardHeading="Booking the long table."
+        cardBody="The workbench at the back seats eight and is yours for two hours. Email us with a date and we will confirm the same day."
+        primaryText="Email to book"
+        primaryHref="mailto:hello@nordencoffee.com"
+        :hours="site.hours" />
+
+    <SectionsValues
+        eyebrow="What to know before you come"
+        :values="values" />
+
+    <SectionsBanner
+        eyebrow="Private events"
+        heading="The whole room, after hours."
+        body="From six in the evening the shop is available for launches, readings and small parties, up to forty standing. We keep the espresso machine on and the lights low."
+        ctaText="Ask about an evening"
+        ctaHref="mailto:hello@nordencoffee.com"
+        image="/images/moment-room.jpg"
+        imageAlt="Oak tables and chairs in the corner of the room" />
+
+    <SectionsJournal eyebrow="While you are here" linkText="All entries" :posts="posts" />
+
+</LayoutsMain>

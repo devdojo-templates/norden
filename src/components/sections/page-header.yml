@@ -1,0 +1,18 @@
+# The visual editor's contract for sections/page-header.html.
+title: Page header
+description: The quiet opening block on an inner page
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "The menu"
+    heading:
+        type: text
+        label: Heading
+        default: "Everything on the board today."
+    body:
+        type: textarea
+        label: Supporting copy
+        description: Leave empty to hide it.
+        rows: 3
+        default: ""

@@ -1,0 +1,19 @@
+{
+    "name": "Norden",
+    "dialect": "html",
+    "description": "A calm, photographic coffee house — a split hero under a rotating seal, a full drinks menu with a page for every cup, a drawn neighbourhood map, and five journal entries.",
+    "icon": "☕",
+    "repo": "https://github.com/devdojo-templates/norden",
+    "order": 23,
+    "category": "business",
+    "theme": "light",
+    "accent": "#5a6b4f",
+    "pages": [
+        "Home",
+        "Menu",
+        "Drink",
+        "Journal",
+        "About",
+        "Visit"
+    ]
+}

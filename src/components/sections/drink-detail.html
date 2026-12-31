@@ -1,0 +1,87 @@
+<Props
+    aboutHeading="About this drink"
+    body=""
+    noteHeading="Made with care"
+    noteBody="We use premium beans, plant-based milks and time-honoured technique to make every drink to order, one at a time."
+    ingredientsHeading="Ingredients"
+    ingredient1=""
+    ingredient2=""
+    ingredient3=""
+    ingredient4=""
+    nutritionHeading="Nutrition information"
+    servingSize=""
+    calories=""
+    totalFat=""
+    carbohydrates=""
+    sugar=""
+    protein=""
+    disclaimer="Nutrition information is estimated and may vary."
+/>
+{{-- The specification. Prose on the left, the facts on the right, split by a single hairline — a spec sheet rather than a stack of cards. The nutrition rows are a real table so a screen reader announces them as one. --}}
+<section class="bg-canvas py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+        <div class="grid rounded-2xl bg-shell lg:grid-cols-2">
+
+            <div class="p-8 sm:p-10 lg:p-14">
+                <h2 class="font-display text-2xl text-ink">{aboutHeading}</h2>
+                <div class="prose mt-6 max-w-[65ch]">{!! body !!}</div>
+
+                <If noteHeading>
+                <div class="mt-10 rounded-2xl bg-canvas p-7">
+                    <Mark size="size-7 text-accent" />
+                    <h3 class="mt-4 font-medium text-ink">{noteHeading}</h3>
+                    <p class="mt-2 max-w-[52ch] text-base/6 text-pretty text-muted sm:text-sm/6">{noteBody}</p>
+                </div>
+                </If>
+            </div>
+
+            <div class="border-line p-8 max-lg:border-t sm:p-10 lg:border-l lg:p-14">
+                <h2 class="font-display text-2xl text-ink">{ingredientsHeading}</h2>
+                <ul role="list" class="mt-6 flex flex-col gap-3">
+                    <If ingredient1><li class="text-base/6 text-ink">{ingredient1}</li></If>
+                    <If ingredient2><li class="text-base/6 text-ink">{ingredient2}</li></If>
+                    <If ingredient3><li class="text-base/6 text-ink">{ingredient3}</li></If>
+                    <If ingredient4><li class="text-base/6 text-ink">{ingredient4}</li></If>
+                </ul>
+
+                <h2 class="mt-12 font-display text-2xl text-ink">{nutritionHeading}</h2>
+                <p class="mt-2 text-sm text-muted">{servingSize}</p>
+
+                <table class="mt-6 w-full">
+                    <caption class="sr-only">Nutrition per {servingSize}</caption>
+                    <thead class="sr-only">
+                        <tr>
+                            <th scope="col" class="whitespace-nowrap">Nutrient</th>
+                            <th scope="col" class="whitespace-nowrap">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t border-line">
+                            <th scope="row" class="py-3 text-left text-base/6 font-normal whitespace-nowrap text-muted sm:text-sm/6">Calories</th>
+                            <td class="py-3 text-right text-base/6 text-ink tabular-nums sm:text-sm/6">{calories}</td>
+                        </tr>
+                        <tr class="border-t border-line">
+                            <th scope="row" class="py-3 text-left text-base/6 font-normal whitespace-nowrap text-muted sm:text-sm/6">Total fat</th>
+                            <td class="py-3 text-right text-base/6 text-ink tabular-nums sm:text-sm/6">{totalFat}</td>
+                        </tr>
+                        <tr class="border-t border-line">
+                            <th scope="row" class="py-3 text-left text-base/6 font-normal whitespace-nowrap text-muted sm:text-sm/6">Carbohydrates</th>
+                            <td class="py-3 text-right text-base/6 text-ink tabular-nums sm:text-sm/6">{carbohydrates}</td>
+                        </tr>
+                        <tr class="border-t border-line">
+                            <th scope="row" class="py-3 text-left text-base/6 font-normal whitespace-nowrap text-muted sm:text-sm/6">Sugar</th>
+                            <td class="py-3 text-right text-base/6 text-ink tabular-nums sm:text-sm/6">{sugar}</td>
+                        </tr>
+                        <tr class="border-t border-line">
+                            <th scope="row" class="py-3 text-left text-base/6 font-normal whitespace-nowrap text-muted sm:text-sm/6">Protein</th>
+                            <td class="py-3 text-right text-base/6 text-ink tabular-nums sm:text-sm/6">{protein}</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p class="mt-6 text-sm text-muted">{disclaimer}</p>
+            </div>
+
+        </div>
+    </div>
+</section>

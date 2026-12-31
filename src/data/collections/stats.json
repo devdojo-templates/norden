@@ -1,0 +1,5 @@
+[
+    { "icon": "cup", "value": "12+", "label": "Signature drinks" },
+    { "icon": "bean", "value": "4", "label": "Single-origin farms" },
+    { "icon": "sun", "value": "7am", "label": "Open daily" }
+]

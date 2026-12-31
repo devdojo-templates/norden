@@ -1,0 +1,15 @@
+<LayoutsMain title="Page not found" description="That page is not on the board." current="/">
+
+    <SectionsPageHeader
+        eyebrow="404"
+        heading="That one is not on the board."
+        body="The page you were after has been moved or never existed. The menu is a good place to start again." />
+
+    <SectionsFavorites
+        eyebrow="Try one of these instead"
+        linkText="View full menu"
+        :drinks="drinks" />
+
+    <SectionsVisit :hours="site.hours" />
+
+</LayoutsMain>

@@ -1,0 +1,33 @@
+<Props
+    heading="Coffee"
+    body="Pulled on a two-group lever machine, ground to order, and served in ceramic unless you ask otherwise."
+    category="Coffee"
+    :drinks="[]"
+/>
+{{-- One course off the menu. The section shows every entry in the drinks collection whose Category matches this block, so adding a drink to the collection puts it on the page automatically — and gives it its own page at the same time. --}}
+<section class="bg-canvas py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
+            <h2 class="display-sub font-display text-ink">{heading}</h2>
+            <If body>
+            <p class="max-w-[52ch] text-base/6 text-pretty text-muted sm:text-sm/6">{body}</p>
+            </If>
+        </div>
+
+        <div class="stagger mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <Foreach drinks="drink">
+                <If condition="drink.category == category">
+                <DrinkCard
+                    :name="drink.name"
+                    :tagline="drink.tagline"
+                    :price="drink.price"
+                    :image="drink.image"
+                    :imageAlt="drink.imageAlt"
+                    :link="drink.link" />
+                </If>
+            </Foreach>
+        </div>
+
+    </div>
+</section>

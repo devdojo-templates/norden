@@ -1,0 +1,109 @@
+# The visual editor's contract for footer.html.
+# The three link columns and the opening hours live in
+# src/data/site.json, so every page shares one copy.
+title: Footer
+description: Four link columns, the newsletter, and the sage bar
+fields:
+    tagline:
+        type: textarea
+        label: Tagline
+        rows: 2
+        default: "Specialty coffee, made with care. For everyday moments that matter."
+    phone:
+        type: text
+        label: Telephone
+        default: "(503) 555-0193"
+    email:
+        type: text
+        label: Email
+        default: "hello@nordencoffee.com"
+    addressLine1:
+        type: text
+        label: Address, first line
+        default: "123 Greenleaf Street"
+    addressLine2:
+        type: text
+        label: Address, second line
+        default: "Portland, OR 97201"
+    showNewsletter:
+        type: toggle
+        label: Show the newsletter block
+        default: "1"
+    newsletterHeading:
+        type: text
+        label: Newsletter heading
+        default: "Newsletter"
+    newsletterBody:
+        type: textarea
+        label: Newsletter copy
+        rows: 2
+        default: "New drinks, events and the occasional lock-in. One note a month, never more."
+    newsletterPlaceholder:
+        type: text
+        label: Newsletter field placeholder
+        default: "Your email address"
+    copyright:
+        type: text
+        label: Copyright line
+        default: "© 2026 Norden Coffee House. All rights reserved."
+    colophon:
+        type: text
+        label: Bar, right-hand line
+        default: "Designed with care."
+    instagramUrl:
+        type: url
+        label: Instagram
+        default: "https://instagram.com"
+    facebookUrl:
+        type: url
+        label: Facebook
+        default: "https://facebook.com"
+    pinterestUrl:
+        type: url
+        label: Pinterest
+        default: "https://pinterest.com"
+    navigation:
+        type: repeater
+        label: Navigation column
+        add_button_label: "Add link"
+        item_label: text
+        source: site.footer_navigation
+        sub_fields:
+            text:
+                type: text
+                label: Label
+                default: "New link"
+            url:
+                type: url
+                label: Link
+                default: "/"
+    information:
+        type: repeater
+        label: Information column
+        add_button_label: "Add link"
+        item_label: text
+        source: site.footer_information
+        sub_fields:
+            text:
+                type: text
+                label: Label
+                default: "New link"
+            url:
+                type: url
+                label: Link
+                default: "/"
+    hours:
+        type: repeater
+        label: Opening hours
+        add_button_label: "Add row"
+        item_label: days
+        source: site.hours
+        sub_fields:
+            days:
+                type: text
+                label: Days
+                default: "Mon – Fri"
+            time:
+                type: text
+                label: Hours
+                default: "7:00 AM – 7:00 PM"

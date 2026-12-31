@@ -1,0 +1,9 @@
+<Props :rating="5" />
+{{-- Five stars, filled left to right from the entry's rating. Never used as a section of its own — it sits inside the guest quotes and the hero card. --}}
+<span class="flex items-center gap-0.5 text-star" role="img" aria-label="Rated {rating} out of 5">
+    <If condition="rating >= 1"><svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="m8 1.6 1.85 4.03 4.4.5-3.27 2.98.88 4.34L8 11.3l-3.86 2.15.88-4.34L1.75 6.13l4.4-.5z"/></svg></If>
+    <If condition="rating >= 2"><svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="m8 1.6 1.85 4.03 4.4.5-3.27 2.98.88 4.34L8 11.3l-3.86 2.15.88-4.34L1.75 6.13l4.4-.5z"/></svg></If>
+    <If condition="rating >= 3"><svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="m8 1.6 1.85 4.03 4.4.5-3.27 2.98.88 4.34L8 11.3l-3.86 2.15.88-4.34L1.75 6.13l4.4-.5z"/></svg></If>
+    <If condition="rating >= 4"><svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="m8 1.6 1.85 4.03 4.4.5-3.27 2.98.88 4.34L8 11.3l-3.86 2.15.88-4.34L1.75 6.13l4.4-.5z"/></svg></If>
+    <If condition="rating >= 5"><svg viewBox="0 0 16 16" class="size-3.5 shrink-0 fill-current" aria-hidden="true"><path d="m8 1.6 1.85 4.03 4.4.5-3.27 2.98.88 4.34L8 11.3l-3.86 2.15.88-4.34L1.75 6.13l4.4-.5z"/></svg></If>
+</span>

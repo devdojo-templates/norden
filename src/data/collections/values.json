@@ -1,0 +1,22 @@
+[
+    {
+        "icon": "leaf",
+        "term": "Ethically sourced beans",
+        "detail": "Four farms, visited every harvest, paid two to four times the commodity price."
+    },
+    {
+        "icon": "croissant",
+        "term": "House-made pastries",
+        "detail": "Laminated over three days and baked twice each morning, at six and at nine."
+    },
+    {
+        "icon": "chair",
+        "term": "A room to stay in",
+        "detail": "Chairs you can sit in for an hour, sockets on two walls, and no closing-time hurry."
+    },
+    {
+        "icon": "calendar",
+        "term": "Tables you can book",
+        "detail": "Reserve in under a minute, including the long table for six at the back."
+    }
+]

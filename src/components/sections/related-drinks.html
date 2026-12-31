@@ -1,0 +1,30 @@
+<Props
+    heading="You might also like"
+    current=""
+    :limit="5"
+    :drinks="[]"
+/>
+{{-- The rest of the board. Everything in the drinks collection except the item you are already looking at, capped at four. --}}
+<section class="bg-canvas pb-16 sm:pb-20 lg:pb-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <h2 class="display-sub border-b border-line pb-6 text-center font-display text-ink">{heading}</h2>
+
+        <div class="stagger mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 [&>*:nth-child(n+5)]:hidden">
+            <Foreach drinks="drink">
+                <If condition="drink.slug != current">
+                    <If condition="loop.iteration <= limit">
+                    <DrinkCard
+                        :name="drink.name"
+                        :tagline="drink.tagline"
+                        :price="drink.price"
+                        :image="drink.image"
+                        :imageAlt="drink.imageAlt"
+                        :link="drink.link" />
+                    </If>
+                </If>
+            </Foreach>
+        </div>
+
+    </div>
+</section>

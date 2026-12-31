@@ -1,0 +1,35 @@
+<LayoutsMain title="About" description="Norden is a small coffee house on Greenleaf Street, built around four farms, three days of lamination and one very good table by the window." current="/about">
+
+    <SectionsPageHeader
+        eyebrow="Our story"
+        heading="A calm corner for crafted coffee."
+        body="We opened in a former hardware shop in 2021 with a second-hand grinder and a plan we have mostly stuck to: buy well, roast small, and make the room somewhere people want to stay." />
+
+    <SectionsStory
+        eyebrow="The room"
+        heading="A former hardware shop with very good light."
+        body="The counter is where the timber racks used to be, and the long table at the back is the shop's original workbench, sanded down and put back to work."
+        bodyTwo="We kept the tiles, the light and most of the shelving. Everything else — the oak, the plants, the chairs you can sit in for ninety minutes — we added slowly, as the shop paid for it."
+        image="/images/interior.jpg"
+        imageAlt="The counter and menu board on a bright morning"
+        :stats="stats" />
+
+    <SectionsValues :values="values" />
+
+    <SectionsBanner
+        eyebrow="Where it starts"
+        heading="Four farms."
+        headingSecondLine="One long relationship each."
+        body="We buy from two farms in Huila, one in Guji and a cooperative of eleven smallholders in Nariño. Keeping the list short is what lets us pay attention — and pay properly."
+        ctaText="Read how we source"
+        ctaHref="/blog/story-behind-our-beans"
+        image="/images/coffee-cherries.jpg"
+        imageAlt="Ripe red coffee cherries on a branch" />
+
+    <SectionsMoments :moments="moments" />
+
+    <SectionsTestimonials :testimonials="testimonials" />
+
+    <SectionsVisit :hours="site.hours" />
+
+</LayoutsMain>

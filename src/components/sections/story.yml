@@ -1,0 +1,59 @@
+# The visual editor's contract for sections/story.html.
+# The three figures come from the stats collection.
+title: Story
+description: Photograph beside a short piece of prose, with three figures underneath
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Our story"
+    heading:
+        type: text
+        label: Heading
+        default: "A calm corner for crafted coffee."
+    body:
+        type: textarea
+        label: First paragraph
+        rows: 3
+        default: "Norden is a neighbourhood coffee house built on the belief that quality and care make better mornings."
+    bodyTwo:
+        type: textarea
+        label: Second paragraph
+        description: Leave empty for a single paragraph.
+        rows: 4
+        default: "We buy from four farms, roast in small batches, and make every drink to order. Whether you are here for the morning ritual or an afternoon reset, the table by the window is yours for as long as you want it."
+    image:
+        type: image
+        label: Photograph
+        default: "/images/interior.jpg"
+    imageAlt:
+        type: text
+        label: Photograph description
+        default: "The counter and menu board on a bright morning"
+    imageSide:
+        type: select
+        label: Photograph side
+        description: Flip it on a second page so two story blocks never read the same.
+        options:
+            left: On the left
+            right: On the right
+        default: "left"
+    stats:
+        type: repeater
+        label: Figures
+        add_button_label: "Add figure"
+        item_label: value
+        source: stats
+        sub_fields:
+            icon:
+                type: text
+                label: Icon name
+                default: "cup"
+            value:
+                type: text
+                label: Figure
+                default: "12+"
+            label:
+                type: text
+                label: Caption
+                default: "Signature drinks"

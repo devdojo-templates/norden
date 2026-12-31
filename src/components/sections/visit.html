@@ -1,0 +1,86 @@
+<Props
+    eyebrow="Visit us"
+    addressLine1="123 Greenleaf Street"
+    addressLine2="Portland, OR 97201"
+    phone="(503) 555-0193"
+    email="hello@nordencoffee.com"
+    mapLabel="Greenleaf & 4th, Portland"
+    cardHeading="We would love to see you."
+    cardBody="Come in for a coffee, stay for the room. There is always a table, and the one by the window is the best seat in the house."
+    primaryText="Book a table"
+    primaryHref="/visit"
+    secondaryText="Get directions"
+    secondaryHref="https://maps.google.com"
+    :hours="[]"
+/>
+{{-- Where to find us. Three columns: the details, the map, and the invitation. The map is drawn in the template's own palette rather than pulled from a map provider, so it loads instantly and never expires. --}}
+<section class="bg-shell py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <h2 class="eyebrow border-b border-line pb-6 text-muted">{eyebrow}</h2>
+
+        <div class="mt-8 grid gap-5 lg:grid-cols-[minmax(0,17rem)_minmax(0,1fr)_minmax(0,22rem)]">
+
+            <dl class="flex flex-col gap-6" data-reveal>
+                <div class="flex gap-3">
+                    <dt class="shrink-0">
+                        <span class="sr-only">Address</span>
+                        <Icon name="pin" size="size-6 text-accent" />
+                    </dt>
+                    <dd class="text-base/6 text-ink sm:text-sm/6">
+                        {addressLine1}<br>{addressLine2}
+                    </dd>
+                </div>
+                <div class="flex gap-3">
+                    <dt class="shrink-0">
+                        <span class="sr-only">Opening hours</span>
+                        <Icon name="clock" size="size-6 text-accent" />
+                    </dt>
+                    <dd class="text-base/6 text-ink tabular-nums sm:text-sm/6">
+                        <Foreach hours="row">
+                        {row.days}: {row.time}<br>
+                        </Foreach>
+                    </dd>
+                </div>
+                <div class="flex gap-3">
+                    <dt class="shrink-0">
+                        <span class="sr-only">Telephone</span>
+                        <Icon name="phone" size="size-6 text-accent" />
+                    </dt>
+                    <dd class="text-base/6 sm:text-sm/6">
+                        <a href="tel:{phone}" class="text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{phone}</a>
+                    </dd>
+                </div>
+                <div class="flex gap-3">
+                    <dt class="shrink-0">
+                        <span class="sr-only">Email</span>
+                        <Icon name="mail" size="size-6 text-accent" />
+                    </dt>
+                    <dd class="min-w-0 text-base/6 break-words sm:text-sm/6">
+                        <a href="mailto:{email}" class="text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{email}</a>
+                    </dd>
+                </div>
+            </dl>
+
+            <div class="min-h-64 overflow-hidden rounded-2xl border border-line" data-reveal>
+                <Map :label="mapLabel" />
+            </div>
+
+            <div class="flex flex-col justify-center rounded-2xl bg-surface p-8" data-reveal>
+                <h3 class="font-display text-2xl text-balance text-ink">{cardHeading}</h3>
+                <p class="mt-4 max-w-[46ch] text-base/7 text-pretty text-muted">{cardBody}</p>
+                <div class="mt-7 flex flex-wrap gap-3">
+                    <a href="{primaryHref}" class="inline-flex items-center gap-2 rounded-full bg-accent py-3 pr-3 pl-6 text-base font-medium text-accent-ink hover:bg-accent-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm">
+                        {primaryText}
+                        <svg viewBox="0 0 16 16" class="size-4 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+                    </a>
+                    <a href="{secondaryHref}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-line py-3 pr-3 pl-6 text-base font-medium text-ink hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm">
+                        {secondaryText}
+                        <svg viewBox="0 0 16 16" class="size-4 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

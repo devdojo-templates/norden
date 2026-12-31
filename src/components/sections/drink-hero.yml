@@ -1,0 +1,64 @@
+# The visual editor's contract for sections/drink-hero.html.
+# On /menu/{slug} every field here is filled from the matching entry of the
+# drinks collection, so edit the drink in the Content editor rather than
+# here.
+title: Drink header
+description: The split masthead of a single item, with its three traits
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Featured drink"
+    name:
+        type: text
+        label: Name
+        default: "Iced Oat Latte"
+    description:
+        type: textarea
+        label: Description
+        rows: 4
+        default: ""
+    price:
+        type: text
+        label: Price
+        default: ""
+    image:
+        type: image
+        label: Photograph
+        default: ""
+    imageAlt:
+        type: text
+        label: Photograph description
+        default: ""
+    ctaText:
+        type: text
+        label: Button text
+        default: "Order now"
+    ctaHref:
+        type: url
+        label: Button link
+        default: "/visit"
+    trait1:
+        type: text
+        label: First trait
+        default: ""
+    trait1Icon:
+        type: text
+        label: First trait icon
+        default: "leaf"
+    trait2:
+        type: text
+        label: Second trait
+        default: ""
+    trait2Icon:
+        type: text
+        label: Second trait icon
+        default: "drop"
+    trait3:
+        type: text
+        label: Third trait
+        default: ""
+    trait3Icon:
+        type: text
+        label: Third trait icon
+        default: "spark"

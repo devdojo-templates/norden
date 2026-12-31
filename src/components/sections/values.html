@@ -1,0 +1,24 @@
+<Props
+    eyebrow="Why guests love Norden"
+    :values="[]"
+/>
+{{-- Four reasons, set as a description list on recessed wells so they read as a group rather than four competing cards. The icons come from the drawn set — change a row's icon name in the values collection to swap one. --}}
+<section class="bg-canvas pb-16 sm:pb-20 lg:pb-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <h2 class="eyebrow border-b border-line pb-6 text-muted">{eyebrow}</h2>
+
+        <dl class="stagger mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <Foreach values="value">
+            <div class="flex gap-4 rounded-2xl bg-shell p-6" data-reveal>
+                <Icon :name="value.icon" size="size-6 shrink-0 text-accent" />
+                <div class="min-w-0">
+                    <dt class="font-medium text-ink">{value.term}</dt>
+                    <dd class="mt-2 text-base/6 text-pretty text-muted sm:text-sm/6">{value.detail}</dd>
+                </div>
+            </div>
+            </Foreach>
+        </dl>
+
+    </div>
+</section>

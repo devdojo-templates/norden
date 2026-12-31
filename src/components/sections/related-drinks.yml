@@ -1,0 +1,57 @@
+# The visual editor's contract for sections/related-drinks.html.
+title: Related drinks
+description: The rest of the board, minus the item already on screen
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "You might also like"
+    current:
+        type: text
+        label: Slug to leave out
+        description: Set by the drink page to the item you are looking at.
+        default: ""
+    limit:
+        type: number
+        label: How many to show
+        description: One spare is rendered and hidden, so every drink page shows four however far down the collection the current item sits.
+        min: 3
+        max: 9
+        step: 1
+        default: "5"
+    drinks:
+        type: repeater
+        label: Menu items
+        add_button_label: "Add item"
+        item_label: name
+        source: drinks
+        sub_fields:
+            name:
+                type: text
+                label: Name
+                default: "New item"
+            slug:
+                type: text
+                label: URL slug
+                default: "new-item"
+            link:
+                type: url
+                label: Page link
+                default: "/menu"
+            price:
+                type: text
+                label: Price
+                default: "$4.00"
+            tagline:
+                type: textarea
+                label: Card description
+                rows: 2
+                default: ""
+            image:
+                type: image
+                label: Photograph
+                default: ""
+            imageAlt:
+                type: text
+                label: Photograph description
+                default: ""

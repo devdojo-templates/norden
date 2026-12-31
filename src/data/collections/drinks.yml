@@ -1,0 +1,33 @@
+# Column types for drinks.json — the source of truth the builder reads.
+# One entry here becomes one page at /menu/{slug} via
+# pages/menu/[drinks.slug].html, one card in the menu grid, and (when
+# featured is on) one card in the home page's signature row.
+fields:
+    name: { type: text }
+    slug: { type: text }
+    link: { type: url }
+    category: { type: text }
+    price: { type: text }
+    featured: { type: toggle }
+    tagline: { type: textarea }
+    description: { type: textarea }
+    image: { type: image }
+    imageAlt: { type: text }
+    eyebrow: { type: text }
+    trait1: { type: text }
+    trait1Icon: { type: text }
+    trait2: { type: text }
+    trait2Icon: { type: text }
+    trait3: { type: text }
+    trait3Icon: { type: text }
+    ingredient1: { type: text }
+    ingredient2: { type: text }
+    ingredient3: { type: text }
+    ingredient4: { type: text }
+    servingSize: { type: text }
+    calories: { type: text }
+    totalFat: { type: text }
+    carbohydrates: { type: text }
+    sugar: { type: text }
+    protein: { type: text }
+    content: { type: richtext }

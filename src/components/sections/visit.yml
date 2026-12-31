@@ -1,0 +1,71 @@
+# The visual editor's contract for sections/visit.html.
+# The opening hours come from src/data/site.json, so the footer and
+# this panel can never disagree.
+title: Visit
+description: Contact details, the drawn map, and the invitation card
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Visit us"
+    addressLine1:
+        type: text
+        label: Address, first line
+        default: "123 Greenleaf Street"
+    addressLine2:
+        type: text
+        label: Address, second line
+        default: "Portland, OR 97201"
+    phone:
+        type: text
+        label: Telephone
+        default: "(503) 555-0193"
+    email:
+        type: text
+        label: Email
+        default: "hello@nordencoffee.com"
+    mapLabel:
+        type: text
+        label: Map description
+        description: Read aloud by screen readers in place of the drawing.
+        default: "Greenleaf & 4th, Portland"
+    cardHeading:
+        type: text
+        label: Card heading
+        default: "We would love to see you."
+    cardBody:
+        type: textarea
+        label: Card copy
+        rows: 3
+        default: "Come in for a coffee, stay for the room. There is always a table, and the one by the window is the best seat in the house."
+    primaryText:
+        type: text
+        label: Primary button
+        default: "Book a table"
+    primaryHref:
+        type: url
+        label: Primary button link
+        default: "/visit"
+    secondaryText:
+        type: text
+        label: Secondary button
+        default: "Get directions"
+    secondaryHref:
+        type: url
+        label: Secondary button link
+        default: "https://maps.google.com"
+    hours:
+        type: repeater
+        label: Opening hours
+        add_button_label: "Add row"
+        item_label: days
+        source: site.hours
+        sub_fields:
+            days:
+                type: text
+                label: Days
+                default: "Mon – Fri"
+            time:
+                type: text
+                label: Hours
+                default: "7:00 AM – 7:00 PM"

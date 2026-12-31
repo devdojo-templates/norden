@@ -1,0 +1,6 @@
+# Column types for testimonials.json — the guest quotes on the home page.
+fields:
+    name: { type: text }
+    quote: { type: textarea }
+    avatar: { type: image }
+    rating: { type: number }

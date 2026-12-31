@@ -1,0 +1,36 @@
+<Props
+    eyebrow="Signature favourites"
+    linkText="View full menu"
+    linkHref="/menu"
+    :drinks="[]"
+/>
+{{-- The signature row. Cards come from the drinks collection: whichever entries have Featured switched on appear here, so reordering the collection reorders the row. Each one links to its own page. --}}
+<section class="bg-canvas py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
+            <h2 class="eyebrow text-muted">{eyebrow}</h2>
+            <If linkText>
+            <a href="{linkHref}" class="inline-flex items-center gap-2 text-sm text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                {linkText}
+                <svg viewBox="0 0 16 16" class="size-4 shrink-0 fill-current" aria-hidden="true"><path d="M8.5 3.3 13.2 8l-4.7 4.7-1.06-1.06 2.89-2.89H2.8V7.25h7.53L7.44 4.36z"/></svg>
+            </a>
+            </If>
+        </div>
+
+        <div class="stagger mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <Foreach drinks="drink">
+                <If condition="drink.featured == '1'">
+                <DrinkCard
+                    :name="drink.name"
+                    :tagline="drink.tagline"
+                    :price="drink.price"
+                    :image="drink.image"
+                    :imageAlt="drink.imageAlt"
+                    :link="drink.link" />
+                </If>
+            </Foreach>
+        </div>
+
+    </div>
+</section>

@@ -1,0 +1,24 @@
+<Props
+    eyebrow="Moments at Norden"
+    body="Snapshots from our space and the people who make it what it is."
+    :moments="[]"
+/>
+{{-- The photo strip. Six frames from the moments collection, two up on a phone and six across on a desktop. Purely atmosphere — nothing here links anywhere, so nothing here is a button. --}}
+<section class="bg-canvas pb-16 sm:pb-20 lg:pb-24">
+    <div class="mx-auto w-full max-w-7xl px-6 sm:px-8">
+
+        <div class="border-b border-line pb-6">
+            <h2 class="eyebrow text-muted">{eyebrow}</h2>
+            <p class="mt-3 max-w-[62ch] text-base/7 text-pretty text-muted">{body}</p>
+        </div>
+
+        <div class="stagger mt-8 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
+            <Foreach moments="moment">
+            <div class="img-zoom aspect-4/5 overflow-hidden rounded-xl bg-shell" data-reveal>
+                <img src="{moment.image}" alt="{moment.imageAlt}" width="700" height="875" loading="lazy" decoding="async" class="size-full object-cover">
+            </div>
+            </Foreach>
+        </div>
+
+    </div>
+</section>

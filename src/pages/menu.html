@@ -1,0 +1,20 @@
+<LayoutsMain title="Menu" description="Everything on the board at Norden — espresso, filter, tea and whatever the bakers sent through this morning." current="/menu">
+
+    <SectionsPageHeader
+        eyebrow="The menu"
+        heading="Everything on the board today."
+        body="Prices include the milk of your choice. Anything with a photograph has its own page, with what goes in it and what it does to your day." />
+
+    <SectionsMenuGrid :drinks="drinks" />
+
+    <SectionsMenuGrid
+        heading="Kitchen"
+        body="Laminated over three days and baked twice each morning, at six and again at nine."
+        category="Kitchen"
+        :drinks="drinks" />
+
+    <SectionsMenuBoard :items="board" />
+
+    <SectionsBanner />
+
+</LayoutsMain>
